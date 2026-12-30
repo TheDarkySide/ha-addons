@@ -1,6 +1,6 @@
 name: "LF Drop Seeder (24/7 WebTorrent)"
 description: "24/7 WebRTC WebTorrent seeder node for drop.lfnetwork.net — zero file bytes stored in the cloud."
-version: "1.0.0"
+version: "1.0.1"
 slug: "lf_drop_seeder"
 init: false
 arch:

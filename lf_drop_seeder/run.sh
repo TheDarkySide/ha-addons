@@ -19,4 +19,4 @@ if [ -f "$OPTIONS_FILE" ]; then
 fi
 
 mkdir -p "$DATA_DIR"
-exec node /app/apps/seeder/dist/index.js
+exec node /app/dist/index.js
