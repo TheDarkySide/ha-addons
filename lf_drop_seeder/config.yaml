@@ -1,0 +1,35 @@
+name: "LF Drop Seeder (24/7 WebTorrent)"
+description: "24/7 WebRTC WebTorrent seeder node for drop.lfnetwork.net — zero file bytes stored in the cloud."
+version: "1.0.0"
+slug: "lf_drop_seeder"
+init: false
+arch:
+  - amd64
+  - aarch64
+host_network: true
+map:
+  - share:rw
+options:
+  seeder_id: "mvd-01-thinkcentre"
+  edge_url: "https://drop.lfnetwork.net"
+  public_upload_url: "https://drop-seed.lfnetwork.net"
+  shared_secret: ""
+  port: 8790
+  data_dir: "/share/lf-drop"
+  stun_servers: "stun:stun.cloudflare.com:3478,stun:stun.l.google.com:19302"
+  turn_url: ""
+  turn_username: ""
+  turn_credential: ""
+  enable_http_fallback: true
+schema:
+  seeder_id: str
+  edge_url: url
+  public_upload_url: url
+  shared_secret: password
+  port: port
+  data_dir: str
+  stun_servers: str
+  turn_url: str?
+  turn_username: str?
+  turn_credential: password?
+  enable_http_fallback: bool
