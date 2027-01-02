@@ -3,6 +3,10 @@
 Personal repository of Home Assistant Add-ons managed by TheDarkySide.
 *(Versión en español más abajo)*
 
+## 🇬🇧 Included Add-ons
+
+- **[LF Drop Seeder (24/7 WebTorrent)](./lf_drop_seeder/DOCS.md)** (`lf_drop_seeder`) — 24/7 WebRTC WebTorrent seeder node for `drop.lfnetwork.net`.
+
 ## 🇬🇧 Installation
 
 1. Navigate to your Home Assistant instance.
@@ -13,6 +17,10 @@ Personal repository of Home Assistant Add-ons managed by TheDarkySide.
 5. Refresh the page (or click "Check for updates") and search for the new add-ons.
 
 ---
+
+## 🇪🇸 Complementos incluidos
+
+- **[LF Drop Seeder (24/7 WebTorrent)](./lf_drop_seeder/DOCS.md)** (`lf_drop_seeder`) — Nodo seeder WebRTC/WebTorrent 24/7 para `drop.lfnetwork.net`.
 
 ## 🇪🇸 Instalación
 
